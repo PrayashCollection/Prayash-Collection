@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prayash Collection</title>
+<meta name="description" content="Quality footwear. Order easily on WhatsApp or by phone.">
+<meta name="theme-color" content="#111827">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap bar">
+    <h1 id="storeName">Prayash Collection</h1>
+    <div class="actions">
+      <a id="callTop" class="btn ghost" href="#">📞 Call</a>
+      <a id="waTop" class="btn wa" href="#" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <h2>Step into comfort & style</h2>
+    <p>Browse our collection and order in one tap on WhatsApp.</p>
+    <button id="installBtn" class="btn" hidden>⬇ Install our app</button>
+  </div>
+</section>
+
+<main class="wrap">
+  <div class="filters">
+    <input id="search" type="search" placeholder="Search shoes...">
+    <select id="category"><option value="">All categories</option></select>
+    <select id="size"><option value="">All sizes</option></select>
+    <select id="sort">
+      <option value="">Sort: Default</option>
+      <option value="low">Price: Low to High</option>
+      <option value="high">Price: High to Low</option>
+    </select>
+  </div>
+  <p id="count" class="count"></p>
+  <div id="grid" class="grid"></div>
+  <p id="empty" class="empty" hidden>No shoes found. Try changing your filters.</p>
+</main>
+
+<section class="about wrap" id="contact">
+  <h3>Visit or contact us</h3>
+  <p id="address"></p>
+  <p>Phone: <a id="phoneLink" href="#"></a></p>
+  <p id="hours"></p>
+  <p><a id="fbLink" href="#" target="_blank" rel="noopener">Facebook</a> ·
+     <a id="igLink" href="#" target="_blank" rel="noopener">Instagram</a></p>
+</section>
+
+<footer><p id="footerText"></p></footer>
+
+<!-- Product popup -->
+<div id="modal" class="modal" hidden>
+  <div class="sheet">
+    <button id="close" class="close" aria-label="Close">×</button>
+    <div id="mImg" class="mimg"></div>
+    <div class="minfo">
+      <h3 id="mName"></h3>
+      <p id="mPrice" class="price"></p>
+      <p id="mDesc"></p>
+      <label>Size</label>
+      <div id="mSizes" class="chips"></div>
+      <label>Color</label>
+      <div id="mColors" class="chips"></div>
+      <p id="mError" class="error" hidden></p>
+      <div class="cta">
+        <a id="mWa" class="btn wa big" href="#" target="_blank" rel="noopener">Order on WhatsApp</a>
+        <a id="mCall" class="btn ghost big" href="#">📞 Call to order</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="products.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

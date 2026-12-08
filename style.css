@@ -1,0 +1,71 @@
+:root{--ink:#111827;--muted:#6b7280;--line:#e5e7eb;--bg:#f9fafb;--brand:#f97316;--wa:#25d366}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg);line-height:1.5}
+.wrap{max-width:1100px;margin:0 auto;padding:0 16px}
+a{color:inherit}
+
+.top{background:var(--ink);color:#fff;position:sticky;top:0;z-index:10}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px}
+.top h1{font-size:1.15rem}
+.actions{display:flex;gap:8px}
+
+.btn{display:inline-block;border:0;border-radius:999px;padding:9px 16px;font-weight:600;font-size:.9rem;
+  text-decoration:none;cursor:pointer;background:var(--brand);color:#fff;text-align:center}
+.btn.wa{background:var(--wa);color:#04370f}
+.btn.ghost{background:transparent;border:1.5px solid currentColor}
+.top .btn.ghost{color:#fff}
+.btn.big{padding:13px 18px;font-size:1rem}
+.btn.disabled{background:#d1d5db;color:#6b7280;pointer-events:none}
+
+.hero{background:linear-gradient(135deg,#111827,#374151);color:#fff;padding:40px 0;text-align:center}
+.hero h2{font-size:clamp(1.5rem,5vw,2.3rem);margin-bottom:6px}
+.hero p{opacity:.85;margin-bottom:14px}
+
+.filters{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:10px;margin:20px 0 8px}
+.filters input,.filters select{padding:11px 12px;border:1px solid var(--line);border-radius:10px;font-size:.95rem;background:#fff;width:100%}
+.count{color:var(--muted);font-size:.85rem;margin-bottom:10px}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px;margin-bottom:30px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;cursor:pointer;transition:.15s}
+.card:hover,.card:focus{transform:translateY(-3px);box-shadow:0 8px 20px rgba(0,0,0,.1);outline:none}
+.thumb{position:relative;aspect-ratio:1/1;background:#f3f4f6}
+.thumb img,.mimg img{width:100%;height:100%;object-fit:cover;display:block}
+.ph{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  font-size:3rem;background:#f3f4f6;color:#9ca3af;text-align:center;padding:10px}
+.ph span{font-size:.8rem;margin-top:6px}
+.badge{position:absolute;top:10px;left:10px;background:#dc2626;color:#fff;font-size:.75rem;padding:3px 9px;border-radius:999px}
+.body{padding:12px}
+.body h4{font-size:1rem}
+.cat{color:var(--muted);font-size:.8rem}
+.price{font-weight:700;color:var(--brand);margin-top:4px}
+.empty{text-align:center;color:var(--muted);padding:30px 0}
+
+.about{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px 16px;margin-bottom:24px}
+.about h3{margin-bottom:8px}
+footer{text-align:center;color:var(--muted);font-size:.85rem;padding:20px 16px 30px}
+
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.55);display:flex;align-items:flex-end;justify-content:center;z-index:50}
+.modal[hidden]{display:none}
+.sheet{background:#fff;width:100%;max-width:760px;max-height:92vh;overflow:auto;border-radius:18px 18px 0 0;position:relative;display:grid}
+.close{position:absolute;top:8px;right:10px;z-index:2;width:36px;height:36px;border-radius:50%;border:0;background:#fff;font-size:1.5rem;cursor:pointer;box-shadow:0 1px 6px rgba(0,0,0,.2)}
+.mimg{aspect-ratio:4/3;background:#f3f4f6}
+.minfo{padding:16px}
+.minfo h3{font-size:1.3rem}
+.minfo .price{font-size:1.2rem;margin:4px 0 8px}
+.minfo label{display:block;font-weight:600;margin:14px 0 6px;font-size:.9rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1.5px solid var(--line);background:#fff;border-radius:10px;padding:8px 14px;font-size:.95rem;cursor:pointer}
+.chip.on{border-color:var(--brand);background:#fff7ed;color:#c2410c;font-weight:700}
+.error{color:#dc2626;font-size:.9rem;margin-top:10px}
+.cta{display:grid;gap:10px;margin-top:18px}
+
+@media(min-width:720px){
+  .modal{align-items:center}
+  .sheet{grid-template-columns:1fr 1fr;border-radius:18px}
+  .mimg{aspect-ratio:auto;min-height:420px}
+}
+@media(max-width:640px){
+  .filters{grid-template-columns:1fr 1fr}
+  .filters input{grid-column:1/-1}
+  .grid{grid-template-columns:repeat(2,1fr);gap:10px}
+}
