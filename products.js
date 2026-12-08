@@ -27,7 +27,7 @@ const PRODUCTS = [
     price: 3500,
     sizes: [40, 41, 42, 43, 44],
     colors: ["Black", "White"],
-    image: "images/shoe1.jpg",
+    image: "images/shoe1",
     description: "Lightweight running shoes with cushioned sole for all-day comfort.",
     inStock: true
   },
